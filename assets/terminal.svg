@@ -1,4 +1,4 @@
-<svg width="840" height="566" viewBox="0 0 840 566" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal running fastfetch, with a text-art portrait of Matej rendered from his profile picture beside a summary: DevOps intern at Deutsche Telekom, CS student at SPSE Kosice">
+<svg width="840" height="566" viewBox="0 0 840 566" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal running fastfetch, with a text-art portrait of Matej rendered from his profile picture beside a summary: Cloud Developer Services intern at Deutsche Telekom, final-year CS student at SPSE Kosice">
   <style>
     text {
       font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
@@ -527,13 +527,13 @@
   <text class="row fade" x="470" y="142" xml:space="preserve" style="animation-delay:1.45s"><tspan fill="#3fb950" font-weight="700">matej</tspan><tspan fill="#e6edf3">@</tspan><tspan fill="#3fb950" font-weight="700">cachyos</tspan></text>
   <text class="row fade" x="470" y="162" xml:space="preserve" style="animation-delay:1.50s" fill="#484f58">-------------</text>
   <text class="row fade" x="470" y="190" xml:space="preserve" style="animation-delay:1.60s"><tspan fill="#3fb950" font-weight="700">OS:        </tspan><tspan fill="#e6edf3">CachyOS Linux x86_64</tspan></text>
-  <text class="row fade" x="470" y="220" xml:space="preserve" style="animation-delay:1.69s"><tspan fill="#3fb950" font-weight="700">Role:      </tspan><tspan fill="#e6edf3">DevOps Intern @ Deutsche Telekom</tspan></text>
-  <text class="row fade" x="470" y="250" xml:space="preserve" style="animation-delay:1.78s"><tspan fill="#3fb950" font-weight="700">School:    </tspan><tspan fill="#e6edf3">SPŠE Košice · dual program</tspan></text>
-  <text class="row fade" x="470" y="280" xml:space="preserve" style="animation-delay:1.87s"><tspan fill="#3fb950" font-weight="700">Stack:     </tspan><tspan fill="#e6edf3">Kubernetes · Docker · AWS</tspan></text>
-  <text class="row fade" x="470" y="310" xml:space="preserve" style="animation-delay:1.96s"><tspan fill="#3fb950" font-weight="700">IaC:       </tspan><tspan fill="#e6edf3">Terraform</tspan></text>
+  <text class="row fade" x="470" y="220" xml:space="preserve" style="animation-delay:1.69s"><tspan fill="#3fb950" font-weight="700">Role:      </tspan><tspan fill="#e6edf3">Intern @ Deutsche Telekom</tspan></text>
+  <text class="row fade" x="470" y="250" xml:space="preserve" style="animation-delay:1.78s"><tspan fill="#3fb950" font-weight="700">Team:      </tspan><tspan fill="#e6edf3">Cloud Developer Services</tspan></text>
+  <text class="row fade" x="470" y="280" xml:space="preserve" style="animation-delay:1.87s"><tspan fill="#3fb950" font-weight="700">School:    </tspan><tspan fill="#e6edf3">SPŠE Košice · dual · final year</tspan></text>
+  <text class="row fade" x="470" y="310" xml:space="preserve" style="animation-delay:1.96s"><tspan fill="#3fb950" font-weight="700">Stack:     </tspan><tspan fill="#e6edf3">Kubernetes · Terraform · AWS</tspan></text>
   <text class="row fade" x="470" y="340" xml:space="preserve" style="animation-delay:2.05s"><tspan fill="#3fb950" font-weight="700">Langs:     </tspan><tspan fill="#e6edf3">Python · JavaScript · Bash</tspan></text>
   <text class="row fade" x="470" y="370" xml:space="preserve" style="animation-delay:2.14s"><tspan fill="#3fb950" font-weight="700">Editor:    </tspan><tspan fill="#e6edf3">Vim · VS Code</tspan></text>
-  <text class="row fade" x="470" y="400" xml:space="preserve" style="animation-delay:2.23s"><tspan fill="#3fb950" font-weight="700">Locales:   </tspan><tspan fill="#e6edf3">sk · en C1 · ja N4 · de A2</tspan></text>
+  <text class="row fade" x="470" y="400" xml:space="preserve" style="animation-delay:2.23s"><tspan fill="#3fb950" font-weight="700">Locales:   </tspan><tspan fill="#e6edf3">sk · en C1 · ja N5 · de A1</tspan></text>
   <text class="row fade" x="470" y="430" xml:space="preserve" style="animation-delay:2.32s"><tspan fill="#3fb950" font-weight="700">Focus:     </tspan><tspan fill="#e6edf3">self-hosting · homelab</tspan></text>
   <text class="row fade" x="470" y="460" xml:space="preserve" style="animation-delay:2.41s"><tspan fill="#3fb950" font-weight="700">WWW:       </tspan><tspan fill="#e6edf3">matejejko.github.io</tspan></text>
 
