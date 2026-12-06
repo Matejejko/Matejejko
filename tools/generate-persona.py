@@ -25,7 +25,7 @@ LIGHT = dict(
 )
 
 NAME = "Matej Papaj"
-TAGLINE = "DevOps intern @ Deutsche Telekom · Košice, Slovakia"
+TAGLINE = "Cloud Developer Services intern @ Deutsche Telekom · Košice, Slovakia"
 STATUS = "OPEN TO COLLAB"
 
 STATS = [
@@ -38,8 +38,8 @@ STATS = [
 LANGS = [
     ("Slovak", "native", 1.00),
     ("English", "C1", 0.78),
-    ("Japanese", "N4", 0.38),
-    ("German", "A2", 0.20),
+    ("Japanese", "N5", 0.20),
+    ("German", "A1", 0.15),
 ]
 
 TILE_X, TILE_W, TILE_GAP = 28, 124, 8
@@ -75,7 +75,7 @@ def build(t):
       <text class="lvl" x="{LEVEL_X}" y="{y}" fill="{t['muted']}">{esc(level)}</text>
     </g>''')
 
-    return f'''<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Persona card for Matej Papaj, DevOps intern at Deutsche Telekom in Košice, Slovakia. On GitHub since 2024, 12+ public repos, a 50/50 school and work split. Languages: Slovak native, English C1, Japanese N4, German A2.">
+    return f'''<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Persona card for Matej Papaj, Cloud Developer Services intern at Deutsche Telekom in Košice, Slovakia. On GitHub since 2024, 12+ public repos, a 50/50 school and work split. Languages: Slovak native, English C1, Japanese N5, German A1.">
   <style>
     text {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }}
     .name {{ font-size: 19px; font-weight: 700; }}

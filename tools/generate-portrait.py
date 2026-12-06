@@ -59,13 +59,13 @@ DARK = dict(
 # ------------------------------------------------------------------ fetch ----
 ROWS_INFO = [
     ("OS:", "CachyOS Linux x86_64"),
-    ("Role:", "DevOps Intern @ Deutsche Telekom"),
-    ("School:", "SPŠE Košice · dual program"),
-    ("Stack:", "Kubernetes · Docker · AWS"),
-    ("IaC:", "Terraform"),
+    ("Role:", "Intern @ Deutsche Telekom"),
+    ("Team:", "Cloud Developer Services"),
+    ("School:", "SPŠE Košice · dual · final year"),
+    ("Stack:", "Kubernetes · Terraform · AWS"),
     ("Langs:", "Python · JavaScript · Bash"),
     ("Editor:", "Vim · VS Code"),
-    ("Locales:", "sk · en C1 · ja N4 · de A2"),
+    ("Locales:", "sk · en C1 · ja N5 · de A1"),
     ("Focus:", "self-hosting · homelab"),
     ("WWW:", "matejejko.github.io"),
 ]
@@ -377,7 +377,7 @@ def build(grid, theme):
         for i, c in enumerate(t["swatches"])
     )
 
-    return f'''<svg width="840" height="{HEIGHT}" viewBox="0 0 840 {HEIGHT}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal running fastfetch, with a text-art portrait of Matej rendered from his profile picture beside a summary: DevOps intern at Deutsche Telekom, CS student at SPSE Kosice">
+    return f'''<svg width="840" height="{HEIGHT}" viewBox="0 0 840 {HEIGHT}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal running fastfetch, with a text-art portrait of Matej rendered from his profile picture beside a summary: Cloud Developer Services intern at Deutsche Telekom, final-year CS student at SPSE Kosice">
   <style>
     text {{
       font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
