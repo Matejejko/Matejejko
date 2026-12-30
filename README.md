@@ -38,16 +38,17 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small 
 
 **Systems**
 
-![Arch Linux, Linux, Bash, PowerShell](https://skillicons.dev/icons?i=arch,linux,bash,powershell)
+![Arch Linux, Ubuntu, Linux, Bash, PowerShell](https://skillicons.dev/icons?i=arch,ubuntu,linux,bash,powershell)
 ![CachyOS](https://img.shields.io/badge/CachyOS-00AA88?style=for-the-badge&logo=cachyos&logoColor=white)
 
 **Languages**
 
-![Python, JavaScript, HTML, CSS](https://skillicons.dev/icons?i=py,js,html,css)
+![Python, JavaScript, Node.js, HTML, CSS](https://skillicons.dev/icons?i=py,js,nodejs,html,css)
 
 **AI**
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white)
+![Anthropic API](https://img.shields.io/badge/Anthropic_API-191919?style=for-the-badge&logo=anthropic&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
 ![AI coding agents](https://img.shields.io/badge/AI_coding_agents-242938?style=for-the-badge)
 
