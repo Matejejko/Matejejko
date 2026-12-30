@@ -45,11 +45,15 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small 
 
 ![Python, JavaScript, HTML, CSS](https://skillicons.dev/icons?i=py,js,html,css)
 
-**AI & tooling**
+**AI**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
+![AI coding agents](https://img.shields.io/badge/AI_coding_agents-242938?style=for-the-badge)
+
+**Tooling**
 
 ![Git, GitLab CI, GitHub, Vim, VS Code](https://skillicons.dev/icons?i=git,gitlab,github,vim,vscode)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white)
-![AI coding agents](https://img.shields.io/badge/AI_coding_agents-242938?style=for-the-badge)
 ![NetBox](https://img.shields.io/badge/NetBox-242938?style=for-the-badge)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-242938?style=for-the-badge)
 
