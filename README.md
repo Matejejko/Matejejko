@@ -32,6 +32,7 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small 
 **Cloud & infrastructure**
 
 ![Kubernetes, Docker, AWS](https://skillicons.dev/icons?i=kubernetes,docker,aws)
+![k3s](https://img.shields.io/badge/k3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black)
 ![VMware vSphere](https://img.shields.io/badge/VMware_vSphere-607078?style=for-the-badge&logo=vmware&logoColor=white)
 ![cloud-init](https://img.shields.io/badge/cloud--init-242938?style=for-the-badge)
 ![Oracle DB](https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge)
@@ -40,10 +41,21 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small 
 
 ![Arch Linux, Ubuntu, Linux, Bash, PowerShell](https://skillicons.dev/icons?i=arch,ubuntu,linux,bash,powershell)
 ![CachyOS](https://img.shields.io/badge/CachyOS-00AA88?style=for-the-badge&logo=cachyos&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge)
+
+**Networking**
+
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
+![ZeroTier](https://img.shields.io/badge/ZeroTier-FFB441?style=for-the-badge&logo=zerotier&logoColor=black)
+![SONiC](https://img.shields.io/badge/SONiC-242938?style=for-the-badge)
 
 **Languages**
 
-![Python, JavaScript, Node.js, HTML, CSS](https://skillicons.dev/icons?i=py,js,nodejs,html,css)
+![Python, JavaScript, TypeScript, HTML, CSS](https://skillicons.dev/icons?i=py,js,ts,html,css)
+
+**Web**
+
+![React, Node.js, FastAPI](https://skillicons.dev/icons?i=react,nodejs,fastapi)
 
 **AI**
 
@@ -54,7 +66,7 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small 
 
 **Tooling**
 
-![Git, GitLab CI, GitHub, Vim, VS Code](https://skillicons.dev/icons?i=git,gitlab,github,vim,vscode)
+![Git, GitLab CI, GitHub, GitHub Actions, Vim, VS Code](https://skillicons.dev/icons?i=git,gitlab,github,githubactions,vim,vscode)
 ![NetBox](https://img.shields.io/badge/NetBox-242938?style=for-the-badge)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-242938?style=for-the-badge)
 
