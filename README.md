@@ -32,22 +32,22 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small 
 **Cloud & infrastructure**
 
 ![Kubernetes, Docker, AWS](https://skillicons.dev/icons?i=kubernetes,docker,aws)
-![k3s](https://img.shields.io/badge/k3s-c2410c?style=for-the-badge&logo=k3s&logoColor=white)
-![VMware vSphere](https://img.shields.io/badge/VMware_vSphere-c2410c?style=for-the-badge&logo=vmware&logoColor=white)
-![cloud-init](https://img.shields.io/badge/cloud--init-c2410c?style=for-the-badge)
-![Oracle DB](https://img.shields.io/badge/Oracle_DB-c2410c?style=for-the-badge)
+![k3s](https://img.shields.io/badge/k3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black)
+![VMware vSphere](https://img.shields.io/badge/VMware_vSphere-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![cloud-init](https://img.shields.io/badge/cloud--init-242938?style=for-the-badge)
+![Oracle DB](https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge)
 
 **Systems**
 
 ![Arch Linux, Ubuntu, Linux, Bash, PowerShell](https://skillicons.dev/icons?i=arch,ubuntu,linux,bash,powershell)
-![CachyOS](https://img.shields.io/badge/CachyOS-c2410c?style=for-the-badge&logo=cachyos&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-c2410c?style=for-the-badge)
+![CachyOS](https://img.shields.io/badge/CachyOS-00AA88?style=for-the-badge&logo=cachyos&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge)
 
 **Networking**
 
-![Tailscale](https://img.shields.io/badge/Tailscale-c2410c?style=for-the-badge&logo=tailscale&logoColor=white)
-![ZeroTier](https://img.shields.io/badge/ZeroTier-c2410c?style=for-the-badge&logo=zerotier&logoColor=white)
-![SONiC](https://img.shields.io/badge/SONiC-c2410c?style=for-the-badge)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
+![ZeroTier](https://img.shields.io/badge/ZeroTier-FFB441?style=for-the-badge&logo=zerotier&logoColor=black)
+![SONiC](https://img.shields.io/badge/SONiC-242938?style=for-the-badge)
 
 **Languages**
 
@@ -59,16 +59,16 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small 
 
 **AI**
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-c2410c?style=for-the-badge&logo=claudecode&logoColor=white)
-![Anthropic API](https://img.shields.io/badge/Anthropic_API-c2410c?style=for-the-badge&logo=anthropic&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-c2410c?style=for-the-badge)
-![AI coding agents](https://img.shields.io/badge/AI_coding_agents-c2410c?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white)
+![Anthropic API](https://img.shields.io/badge/Anthropic_API-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
+![AI coding agents](https://img.shields.io/badge/AI_coding_agents-242938?style=for-the-badge)
 
 **Tooling**
 
 ![Git, GitLab CI, GitHub, GitHub Actions, Vim, VS Code](https://skillicons.dev/icons?i=git,gitlab,github,githubactions,vim,vscode)
-![NetBox](https://img.shields.io/badge/NetBox-c2410c?style=for-the-badge)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-c2410c?style=for-the-badge)
+![NetBox](https://img.shields.io/badge/NetBox-242938?style=for-the-badge)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-242938?style=for-the-badge)
 
 ## Persona
 
