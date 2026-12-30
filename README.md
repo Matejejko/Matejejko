@@ -6,7 +6,9 @@
 
 <div align="center">
 
-[**Portfolio**](https://matejejko.github.io) · [**LinkedIn**](https://www.linkedin.com/in/matej-papaj) · [**Instagram**](https://instagram.com/matejejko)
+[![Portfolio](https://img.shields.io/badge/Portfolio-c2410c?style=for-the-badge)](https://matejejko.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-c2410c?style=for-the-badge)](https://www.linkedin.com/in/matej-papaj)
+[![Instagram](https://img.shields.io/badge/Instagram-c2410c?style=for-the-badge)](https://instagram.com/matejejko)
 
 <br>
 
@@ -25,13 +27,31 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a k3s ho
 - **Data-center infrastructure** — servers and network devices over CLI and BMC, Bash automation, NetBox and ServiceNow
 - **Infrastructure as code** — Terraform and cloud-init on VMware vSphere for my Dual Lab project
 - **Self-hosting** — a single-node k3s cluster on my own hardware, with NetworkPolicies, scheduled backups and remote access over Tailscale and ZeroTier
-- **Web development** — browser extensions ([Shiori](https://github.com/Matejejko/shiori), [CookedTranslate](https://github.com/Matejejko/CookedTranslate)) and a [homelab dashboard](https://github.com/Matejejko/homelab_dashboard), built with JavaScript, TypeScript, React and FastAPI
+- **Web development** — browser extensions and dashboards with JavaScript, TypeScript, React and FastAPI
+
+## Projects
+
+<table>
+  <tr>
+    <td width="45%"><a href="https://github.com/Matejejko/shiori"><img src="assets/projects/shiori.webp" alt="Shiori library, half in the dark theme and half in the light one: manga covers with reading progress and badges for new chapters" width="100%"></a></td>
+    <td><b><a href="https://github.com/Matejejko/shiori">Shiori</a></b><br>A manga tracker that lives in your browser. It saves the chapter you are on, spots new ones and syncs through your own cloud.<br><br><sub>JavaScript · Manifest V3 · WebDAV</sub></td>
+  </tr>
+  <tr>
+    <td width="45%"><a href="https://github.com/Matejejko/CookedTranslate"><img src="assets/projects/cookedtranslate.webp" alt="CookedTranslate: Japanese subtitles with readings and meanings over the hard words, and the dictionary window of a clicked word" width="100%"></a></td>
+    <td><b><a href="https://github.com/Matejejko/CookedTranslate">CookedTranslate</a></b><br>Japanese subtitles for YouTube that explain only the words above your level. In development.<br><br><sub>TypeScript · esbuild · Vitest</sub></td>
+  </tr>
+  <tr>
+    <td width="45%"><a href="https://github.com/Matejejko/homelab_dashboard"><img src="assets/projects/homelab-dashboard.webp" alt="Homelab Dashboard with sample data: CPU, RAM and network graphs, storage, temperature, uptime and a list of services" width="100%"></a></td>
+    <td><b><a href="https://github.com/Matejejko/homelab_dashboard">Homelab Dashboard</a></b><br>Live host metrics and health checks for a k3s homelab. It finds Kubernetes and Docker services by itself.<br><br><sub>React · FastAPI · Kubernetes · Docker</sub></td>
+  </tr>
+</table>
 
 ## Stack
 
 **Cloud & infrastructure**
 
 ![Kubernetes, Docker, AWS](https://skillicons.dev/icons?i=kubernetes,docker,aws)
+
 ![k3s](https://img.shields.io/badge/k3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black)
 ![VMware vSphere](https://img.shields.io/badge/VMware_vSphere-607078?style=for-the-badge&logo=vmware&logoColor=white)
 ![cloud-init](https://img.shields.io/badge/cloud--init-242938?style=for-the-badge)
@@ -40,6 +60,7 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a k3s ho
 **Systems**
 
 ![Arch Linux, Ubuntu, Linux, Bash, PowerShell](https://skillicons.dev/icons?i=arch,ubuntu,linux,bash,powershell)
+
 ![CachyOS](https://img.shields.io/badge/CachyOS-00AA88?style=for-the-badge&logo=cachyos&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge)
 
@@ -49,13 +70,9 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a k3s ho
 ![ZeroTier](https://img.shields.io/badge/ZeroTier-FFB441?style=for-the-badge&logo=zerotier&logoColor=black)
 ![SONiC](https://img.shields.io/badge/SONiC-242938?style=for-the-badge)
 
-**Languages**
+**Languages & web**
 
-![Python, JavaScript, TypeScript, HTML, CSS](https://skillicons.dev/icons?i=py,js,ts,html,css)
-
-**Web**
-
-![React, Node.js, FastAPI](https://skillicons.dev/icons?i=react,nodejs,fastapi)
+![Python, JavaScript, TypeScript, HTML, CSS, React, Node.js, FastAPI](https://skillicons.dev/icons?i=py,js,ts,html,css,react,nodejs,fastapi)
 
 **AI**
 
@@ -67,6 +84,7 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a k3s ho
 **Tooling**
 
 ![Git, GitLab CI, GitHub, GitHub Actions, Vim, VS Code](https://skillicons.dev/icons?i=git,gitlab,github,githubactions,vim,vscode)
+
 ![NetBox](https://img.shields.io/badge/NetBox-242938?style=for-the-badge)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-242938?style=for-the-badge)
 
@@ -87,11 +105,6 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a k3s ho
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
   <img src="assets/divider-dark.svg" alt="" width="100%">
 </picture>
-
-<sub>[Portfolio](https://matejejko.github.io) · [LinkedIn](https://www.linkedin.com/in/matej-papaj) · [Instagram](https://instagram.com/matejejko)</sub>
-
-<br>
-<br>
 
 <sub>The portrait in the terminal is generated from my GitHub avatar — see <a href="tools/generate-portrait.py"><code>tools/generate-portrait.py</code></a>.</sub>
 
