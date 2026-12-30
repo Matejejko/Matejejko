@@ -18,16 +18,24 @@
 
 ## About
 
-I came to tech sideways — I started out studying hotel management before switching to computer science. Today I'm in the **final year** of a **dual education program** between **Deutsche Telekom** and **SPŠE Košice**: half academic theory, half hands-on work. In the Chapter Cloud Developer Services team I work on servers and network devices in two German data centers; before that I built AWS services with Terraform.
+I came to tech sideways: I started out studying hotel management, then switched to computer science.
 
-Away from work and school I daily-drive Arch-based Linux (CachyOS), run a k3s homelab, build web projects, and study Japanese.
+Today I'm in the **final year** of a dual education program, half theory at **SPŠE Košice** and half hands-on work at **Deutsche Telekom**. I'm on the Chapter Cloud Developer Services team; before that I built AWS services with Terraform.
+
+Outside of work and school I daily-drive Arch-based Linux (CachyOS), run a homelab and study Japanese.
 
 ## Current focus
 
-- **Data-center infrastructure** — servers and network devices over CLI and BMC, Bash automation, NetBox and ServiceNow
-- **Infrastructure as code** — Terraform and cloud-init on VMware vSphere for my Dual Lab project
-- **Self-hosting** — a single-node k3s cluster on my own hardware, with NetworkPolicies, scheduled backups and remote access over Tailscale and ZeroTier
-- **Web development** — browser extensions and dashboards with JavaScript, TypeScript, React and FastAPI
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Data centers</b><br>Servers and network devices in two German data centers, over CLI and BMC.<br><br><sub>Bash · NetBox · ServiceNow</sub></td>
+    <td width="50%" valign="top"><b>Infrastructure as code</b><br>Self-service Linux servers on VMware vSphere, my Dual Lab project.<br><br><sub>Terraform · cloud-init</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Self-hosting</b><br>A single-node k3s cluster on my own hardware, with scheduled backups and remote access.<br><br><sub>NetworkPolicies · Tailscale · ZeroTier</sub></td>
+    <td width="50%" valign="top"><b>Web development</b><br>Browser extensions and dashboards, like the projects below.<br><br><sub>JavaScript · TypeScript · React · FastAPI</sub></td>
+  </tr>
+</table>
 
 ## Projects
 
