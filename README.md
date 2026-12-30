@@ -47,7 +47,7 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small 
 
 **AI & tooling**
 
-![Git, GitLab CI, Vim, VS Code](https://skillicons.dev/icons?i=git,gitlab,vim,vscode)
+![Git, GitLab CI, GitHub, Vim, VS Code](https://skillicons.dev/icons?i=git,gitlab,github,vim,vscode)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white)
 ![AI coding agents](https://img.shields.io/badge/AI_coding_agents-242938?style=for-the-badge)
 ![NetBox](https://img.shields.io/badge/NetBox-242938?style=for-the-badge)
