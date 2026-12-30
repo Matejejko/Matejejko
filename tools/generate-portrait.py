@@ -350,17 +350,17 @@ def typed(text, x, y, theme, start=0.50, step=0.06):
     )
 
 
-HEIGHT = 566
-INFO_X = 470
+WIDTH, HEIGHT = 700, 444
+INFO_X = 346
 
 
 def build(grid, theme):
     t = theme
-    cmd, cmd_end = typed(COMMAND, 28, 86, t)
+    cmd, cmd_end = typed(COMMAND, 28, 82, t)
     hide = cmd_end + 0.35
 
     info = []
-    y = 190
+    y = 160
     for i, (k, v) in enumerate(ROWS_INFO):
         info.append(
             '  <text class="row fade" x="%d" y="%d" xml:space="preserve" '
@@ -369,16 +369,16 @@ def build(grid, theme):
             % (INFO_X, y, 1.60 + i * 0.09, t["accent"], esc(k.ljust(11)),
                t["text"], esc(v))
         )
-        y += 30
+        y += 22
 
     swatches = "\n".join(
-        '    <rect class="fade" style="animation-delay:%.2fs" x="%d" y="486" '
+        '    <rect class="fade" style="animation-delay:%.2fs" x="%d" y="372" '
         'width="24" height="14" rx="2" fill="%s"/>'
         % (2.55 + i * 0.04, INFO_X + i * 28, c)
         for i, c in enumerate(t["swatches"])
     )
 
-    return f'''<svg width="840" height="{HEIGHT}" viewBox="0 0 840 {HEIGHT}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal running fastfetch, with a text-art portrait of Matej rendered from his profile picture beside a summary: Cloud Developer Services intern at Deutsche Telekom, final-year CS student at SPSE Kosice">
+    return f'''<svg width="{WIDTH}" height="{HEIGHT}" viewBox="0 0 {WIDTH} {HEIGHT}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal running fastfetch, with a text-art portrait of Matej rendered from his profile picture beside a summary: Cloud Developer Services intern at Deutsche Telekom, final-year CS student at SPSE Kosice">
   <style>
     text {{
       font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
@@ -413,24 +413,24 @@ def build(grid, theme):
   </style>
 
   <!-- window -->
-  <rect x="1.5" y="1.5" width="837" height="{HEIGHT - 3}" rx="12" fill="{t['surface']}" stroke="{t['border']}" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="{WIDTH - 3}" height="{HEIGHT - 3}" rx="12" fill="{t['surface']}" stroke="{t['border']}" stroke-width="1.5"/>
   <circle cx="28" cy="27" r="7" fill="#ff5f57"/>
   <circle cx="52" cy="27" r="7" fill="#febc2e"/>
   <circle cx="76" cy="27" r="7" fill="#28c840"/>
-  <text class="ttl" x="420" y="31.5" text-anchor="middle" fill="{t['muted']}">matej@cachyos: ~</text>
-  <line x1="1.5" y1="52" x2="838.5" y2="52" stroke="{t['border']}"/>
+  <text class="ttl" x="{WIDTH / 2:.0f}" y="31.5" text-anchor="middle" fill="{t['muted']}">matej@cachyos: ~</text>
+  <line x1="1.5" y1="52" x2="{WIDTH - 1.5}" y2="52" stroke="{t['border']}"/>
 
   <!-- prompt + typed command -->
 {cmd}
 
   <!-- text-art portrait, generated from the GitHub avatar -->
-  <g>
+  <g transform="translate(8 28) scale(0.7)">
 {art_block(grid, t)}
   </g>
 
   <!-- fetch output -->
-  <text class="row fade" x="{INFO_X}" y="142" xml:space="preserve" style="animation-delay:1.45s"><tspan fill="{t['accent']}" font-weight="700">matej</tspan><tspan fill="{t['text']}">@</tspan><tspan fill="{t['accent']}" font-weight="700">cachyos</tspan></text>
-  <text class="row fade" x="{INFO_X}" y="162" xml:space="preserve" style="animation-delay:1.50s" fill="{t['rule']}">-------------</text>
+  <text class="row fade" x="{INFO_X}" y="118" xml:space="preserve" style="animation-delay:1.45s"><tspan fill="{t['accent']}" font-weight="700">matej</tspan><tspan fill="{t['text']}">@</tspan><tspan fill="{t['accent']}" font-weight="700">cachyos</tspan></text>
+  <text class="row fade" x="{INFO_X}" y="136" xml:space="preserve" style="animation-delay:1.50s" fill="{t['rule']}">-------------</text>
 {chr(10).join(info)}
 
   <!-- terminal colour palette -->
@@ -439,7 +439,7 @@ def build(grid, theme):
   </g>
 
   <!-- fresh prompt -->
-  <text class="row fade" x="28" y="542" xml:space="preserve" style="animation-delay:3.1s"><tspan fill="{t['accent']}" font-weight="700">matej@cachyos</tspan><tspan fill="{t['muted']}"> </tspan><tspan fill="{t['path']}" font-weight="700">~</tspan><tspan fill="{t['muted']}"> $ </tspan><tspan class="cursor" fill="{t['text']}">█</tspan></text>
+  <text class="row fade" x="28" y="422" xml:space="preserve" style="animation-delay:3.1s"><tspan fill="{t['accent']}" font-weight="700">matej@cachyos</tspan><tspan fill="{t['muted']}"> </tspan><tspan fill="{t['path']}" font-weight="700">~</tspan><tspan fill="{t['muted']}"> $ </tspan><tspan class="cursor" fill="{t['text']}">█</tspan></text>
 </svg>
 '''
 
