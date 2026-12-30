@@ -29,11 +29,26 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small 
 
 ## Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack-dark.svg" alt="Stack — cloud & infrastructure: Kubernetes, Docker, Terraform, AWS · systems: Arch Linux/CachyOS, Bash, PowerShell · languages: Python, JavaScript, HTML/CSS · tooling: Git, GitLab CI, NetBox, ServiceNow" width="100%">
-</picture>
+**Cloud & infrastructure**
+
+![Kubernetes, Docker, Terraform, AWS](https://skillicons.dev/icons?i=kubernetes,docker,terraform,aws)
+![VMware vSphere](https://img.shields.io/badge/VMware_vSphere-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![cloud-init](https://img.shields.io/badge/cloud--init-242938?style=for-the-badge)
+
+**Systems**
+
+![Arch Linux, Linux, Bash, PowerShell](https://skillicons.dev/icons?i=arch,linux,bash,powershell)
+![CachyOS](https://img.shields.io/badge/CachyOS-00AA88?style=for-the-badge&logo=cachyos&logoColor=white)
+
+**Languages**
+
+![Python, JavaScript, HTML, CSS](https://skillicons.dev/icons?i=py,js,html,css)
+
+**Tooling**
+
+![Git, GitLab CI, Vim, VS Code](https://skillicons.dev/icons?i=git,gitlab,vim,vscode)
+![NetBox](https://img.shields.io/badge/NetBox-242938?style=for-the-badge)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-242938?style=for-the-badge)
 
 ## Persona
 
