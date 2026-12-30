@@ -10,7 +10,7 @@
 
 <br>
 
-<img src="assets/terminal.svg" alt="Terminal running fastfetch. A text-art portrait rendered from my profile picture sits beside the output: CachyOS Linux, Cloud Developer Services intern at Deutsche Telekom, final-year CS at SPŠE Košice on a dual program, working with Kubernetes, Terraform and AWS" width="100%">
+<img src="assets/terminal.svg" alt="Terminal running fastfetch. A text-art portrait rendered from my profile picture sits beside the output: CachyOS Linux, Cloud Developer Services intern at Deutsche Telekom, final-year CS at SPŠE Košice on a dual program, working with Kubernetes, Docker and AWS" width="100%">
 
 </div>
 
@@ -18,14 +18,14 @@
 
 I came to tech sideways — I started out studying hotel management before switching to computer science. Today I'm in the **final year** of a **dual education program** between **Deutsche Telekom** and **SPŠE Košice**: half academic theory, half hands-on work. In the Chapter Cloud Developer Services team I work on servers and network devices in two German data centers; before that I built AWS services with Terraform.
 
-Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small homelab, build web projects, and study Japanese.
+Away from work and school I daily-drive Arch-based Linux (CachyOS), run a k3s homelab, build web projects, and study Japanese.
 
 ## Current focus
 
 - **Data-center infrastructure** — servers and network devices over CLI and BMC, Bash automation, NetBox and ServiceNow
 - **Infrastructure as code** — Terraform and cloud-init on VMware vSphere for my Dual Lab project
-- **Self-hosting** — running and automating services on my own hardware
-- **Web development** — building projects with JavaScript, HTML/CSS and Python
+- **Self-hosting** — a single-node k3s cluster on my own hardware, with NetworkPolicies, scheduled backups and remote access over Tailscale and ZeroTier
+- **Web development** — browser extensions ([Shiori](https://github.com/Matejejko/shiori), [CookedTranslate](https://github.com/Matejejko/CookedTranslate)) and a [homelab dashboard](https://github.com/Matejejko/homelab_dashboard), built with JavaScript, TypeScript, React and FastAPI
 
 ## Stack
 

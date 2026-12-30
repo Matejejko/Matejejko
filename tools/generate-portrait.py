@@ -63,7 +63,7 @@ ROWS_INFO = [
     ("Role:", "Intern @ Deutsche Telekom"),
     ("Team:", "Cloud Developer Services"),
     ("School:", "SPŠE Košice · dual · final year"),
-    ("Stack:", "Kubernetes · Terraform · AWS"),
+    ("Stack:", "Kubernetes · Docker · AWS"),
     ("Langs:", "Python · JavaScript · Bash"),
     ("Editor:", "Vim · VS Code"),
     ("Locales:", "sk · en C1 · ja N5 · de A1"),
