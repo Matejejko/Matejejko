@@ -31,9 +31,10 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small 
 
 **Cloud & infrastructure**
 
-![Kubernetes, Docker, Terraform, AWS](https://skillicons.dev/icons?i=kubernetes,docker,terraform,aws)
+![Kubernetes, Docker, AWS](https://skillicons.dev/icons?i=kubernetes,docker,aws)
 ![VMware vSphere](https://img.shields.io/badge/VMware_vSphere-607078?style=for-the-badge&logo=vmware&logoColor=white)
 ![cloud-init](https://img.shields.io/badge/cloud--init-242938?style=for-the-badge)
+![Oracle DB](https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge)
 
 **Systems**
 
@@ -44,9 +45,11 @@ Away from work and school I daily-drive Arch-based Linux (CachyOS), run a small 
 
 ![Python, JavaScript, HTML, CSS](https://skillicons.dev/icons?i=py,js,html,css)
 
-**Tooling**
+**AI & tooling**
 
 ![Git, GitLab CI, Vim, VS Code](https://skillicons.dev/icons?i=git,gitlab,vim,vscode)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white)
+![AI coding agents](https://img.shields.io/badge/AI_coding_agents-242938?style=for-the-badge)
 ![NetBox](https://img.shields.io/badge/NetBox-242938?style=for-the-badge)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-242938?style=for-the-badge)
 
