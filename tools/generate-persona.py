@@ -13,15 +13,16 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 W, H = 840, 264
 
+# Shiori's palette: src/ui/base.css in Matejejko/shiori
 DARK = dict(
-    surface="#161b22", inset="#0d1117", border="#30363d", track="#21262d",
-    text="#e6edf3", muted="#8b949e", dim="#484f58",
-    accent="#3fb950", accent_bg="#0d2417",
+    surface="#22201d", inset="#171614", border="#37332e", track="#3d3833",
+    text="#ece8e1", muted="#a39d93", dim="#77706a",
+    accent="#f97316", accent_bg="#3a2a1d",
 )
 LIGHT = dict(
-    surface="#f6f8fa", inset="#ffffff", border="#d0d7de", track="#e4e8ed",
-    text="#1f2328", muted="#57606a", dim="#8c959f",
-    accent="#1a7f37", accent_bg="#dafbe1",
+    surface="#fbf7f1", inset="#f3ece2", border="#e2d6c6", track="#ddd0bd",
+    text="#2a2118", muted="#6e604f", dim="#8f8170",
+    accent="#c2410c", accent_bg="#f6e3d4",
 )
 
 NAME = "Matej Papaj"

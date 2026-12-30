@@ -42,18 +42,18 @@
 
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#1a7f37"/>
-      <stop offset="1" stop-color="#1a7f37" stop-opacity="0"/>
+      <stop offset="0" stop-color="#c2410c"/>
+      <stop offset="1" stop-color="#c2410c" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <!-- wordmark -->
-  <text class="name" x="36" y="82" fill="#1f2328">Matej Papaj<tspan class="cursor" fill="#1a7f37">&#9613;</tspan></text>
-  <text class="tag" x="38" y="116" xml:space="preserve"><tspan fill="#1a7f37" font-weight="700">&gt; </tspan><tspan fill="#57606a">intern @ deutsche telekom &#183; final-year cs student @ sp&#353;e ko&#353;ice</tspan></text>
+  <text class="name" x="36" y="82" fill="#2a2118">Matej Papaj<tspan class="cursor" fill="#c2410c">&#9613;</tspan></text>
+  <text class="tag" x="38" y="116" xml:space="preserve"><tspan fill="#c2410c" font-weight="700">&gt; </tspan><tspan fill="#6e604f">intern @ deutsche telekom &#183; final-year cs student @ sp&#353;e ko&#353;ice</tspan></text>
   <rect class="line" x="38" y="134" width="260" height="3" rx="1.5" fill="url(#g)"/>
 
   <!-- infrastructure graph -->
-  <g stroke="#d0d7de" stroke-width="1.5">
+  <g stroke="#e2d6c6" stroke-width="1.5">
     <line class="edge" pathLength="100" x1="605" y1="45"  x2="693" y2="28"  style="animation-delay:.20s"/>
     <line class="edge" pathLength="100" x1="693" y1="28"  x2="788" y2="52"  style="animation-delay:.35s"/>
     <line class="edge" pathLength="100" x1="605" y1="45"  x2="648" y2="95"  style="animation-delay:.50s"/>
@@ -61,13 +61,13 @@
     <line class="edge" pathLength="100" x1="745" y1="110" x2="788" y2="52"  style="animation-delay:.80s"/>
     <line class="edge" pathLength="100" x1="745" y1="110" x2="806" y2="128" style="animation-delay:.95s"/>
   </g>
-  <circle class="pulse" cx="648" cy="95" r="10" fill="none" stroke="#1a7f37" stroke-width="2"/>
+  <circle class="pulse" cx="648" cy="95" r="10" fill="none" stroke="#c2410c" stroke-width="2"/>
   <g>
-    <circle class="node" style="animation-delay:.40s" cx="605" cy="45"  r="7" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
-    <circle class="node" style="animation-delay:.55s" cx="693" cy="28"  r="7" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
-    <circle class="node" style="animation-delay:.70s" cx="788" cy="52"  r="7" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
-    <circle class="node" style="animation-delay:.85s" cx="648" cy="95"  r="7" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
-    <circle class="node" style="animation-delay:1.00s" cx="745" cy="110" r="7" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
-    <circle class="node" style="animation-delay:1.15s" cx="806" cy="128" r="7" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
+    <circle class="node" style="animation-delay:.40s" cx="605" cy="45"  r="7" fill="#f3ece2" stroke="#8f8170" stroke-width="1.5"/>
+    <circle class="node" style="animation-delay:.55s" cx="693" cy="28"  r="7" fill="#f3ece2" stroke="#8f8170" stroke-width="1.5"/>
+    <circle class="node" style="animation-delay:.70s" cx="788" cy="52"  r="7" fill="#f3ece2" stroke="#8f8170" stroke-width="1.5"/>
+    <circle class="node" style="animation-delay:.85s" cx="648" cy="95"  r="7" fill="#f6e3d4" stroke="#c2410c" stroke-width="2"/>
+    <circle class="node" style="animation-delay:1.00s" cx="745" cy="110" r="7" fill="#f3ece2" stroke="#8f8170" stroke-width="1.5"/>
+    <circle class="node" style="animation-delay:1.15s" cx="806" cy="128" r="7" fill="#f3ece2" stroke="#8f8170" stroke-width="1.5"/>
   </g>
 </svg>

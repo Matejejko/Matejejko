@@ -32,76 +32,76 @@
     }
   </style>
 
-  <rect x="1.5" y="1.5" width="837" height="261" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="837" height="261" rx="12" fill="#fbf7f1" stroke="#e2d6c6" stroke-width="1.5"/>
 
   <!-- header -->
   <g class="unit" style="animation-delay:.05s">
-    <rect x="28" y="24" width="48" height="48" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
-    <text class="mono" x="52" y="54" text-anchor="middle" fill="#1a7f37">MP</text>
-    <text class="name" x="92" y="46" fill="#1f2328">Matej Papaj</text>
-    <text class="tag"  x="92" y="67" fill="#57606a">Cloud Developer Services intern @ Deutsche Telekom · Košice, Slovakia</text>
+    <rect x="28" y="24" width="48" height="48" rx="10" fill="#f6e3d4" stroke="#c2410c" stroke-width="1.5"/>
+    <text class="mono" x="52" y="54" text-anchor="middle" fill="#c2410c">MP</text>
+    <text class="name" x="92" y="46" fill="#2a2118">Matej Papaj</text>
+    <text class="tag"  x="92" y="67" fill="#6e604f">Cloud Developer Services intern @ Deutsche Telekom · Košice, Slovakia</text>
   </g>
 
   <g class="unit" style="animation-delay:.18s">
-    <rect x="654" y="35" width="158" height="26" rx="13" fill="#dafbe1" stroke="#1a7f37"/>
-    <circle class="ring" cx="672" cy="48" r="4" fill="none" stroke="#1a7f37" stroke-width="1.5"/>
-    <circle class="led"  cx="672" cy="48" r="3.5" fill="#1a7f37"/>
-    <text class="pill" x="686" y="52" fill="#1a7f37">OPEN TO COLLAB</text>
+    <rect x="654" y="35" width="158" height="26" rx="13" fill="#f6e3d4" stroke="#c2410c"/>
+    <circle class="ring" cx="672" cy="48" r="4" fill="none" stroke="#c2410c" stroke-width="1.5"/>
+    <circle class="led"  cx="672" cy="48" r="3.5" fill="#c2410c"/>
+    <text class="pill" x="686" y="52" fill="#c2410c">OPEN TO COLLAB</text>
   </g>
 
-  <line x1="28" y1="94" x2="812" y2="94" stroke="#d0d7de"/>
+  <line x1="28" y1="94" x2="812" y2="94" stroke="#e2d6c6"/>
 
   <!-- section labels -->
-  <text class="sec" x="28"  y="116" fill="#8c959f">AT A GLANCE</text>
-  <text class="sec" x="452" y="116" fill="#8c959f">LANGUAGES</text>
+  <text class="sec" x="28"  y="116" fill="#8f8170">AT A GLANCE</text>
+  <text class="sec" x="452" y="116" fill="#8f8170">LANGUAGES</text>
 
   <!-- stat tiles -->
   <g>
     <g class="unit" style="animation-delay:0.30s">
-      <rect x="28" y="126" width="124" height="86" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-      <text class="num" x="90" y="168" text-anchor="middle" fill="#1f2328">2024</text>
-      <text class="cap" x="90" y="188" text-anchor="middle" fill="#57606a">ON GITHUB</text>
-      <text class="cap" x="90" y="201" text-anchor="middle" fill="#57606a">SINCE</text>
+      <rect x="28" y="126" width="124" height="86" rx="8" fill="#f3ece2" stroke="#e2d6c6"/>
+      <text class="num" x="90" y="168" text-anchor="middle" fill="#2a2118">2024</text>
+      <text class="cap" x="90" y="188" text-anchor="middle" fill="#6e604f">ON GITHUB</text>
+      <text class="cap" x="90" y="201" text-anchor="middle" fill="#6e604f">SINCE</text>
     </g>
     <g class="unit" style="animation-delay:0.40s">
-      <rect x="160" y="126" width="124" height="86" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-      <text class="num" x="222" y="168" text-anchor="middle" fill="#1f2328">12+</text>
-      <text class="cap" x="222" y="188" text-anchor="middle" fill="#57606a">PUBLIC</text>
-      <text class="cap" x="222" y="201" text-anchor="middle" fill="#57606a">REPOS</text>
+      <rect x="160" y="126" width="124" height="86" rx="8" fill="#f3ece2" stroke="#e2d6c6"/>
+      <text class="num" x="222" y="168" text-anchor="middle" fill="#2a2118">12+</text>
+      <text class="cap" x="222" y="188" text-anchor="middle" fill="#6e604f">PUBLIC</text>
+      <text class="cap" x="222" y="201" text-anchor="middle" fill="#6e604f">REPOS</text>
     </g>
     <g class="unit" style="animation-delay:0.50s">
-      <rect x="292" y="126" width="124" height="86" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-      <text class="num" x="354" y="168" text-anchor="middle" fill="#1f2328">50/50</text>
-      <text class="cap" x="354" y="188" text-anchor="middle" fill="#57606a">SCHOOL &amp;</text>
-      <text class="cap" x="354" y="201" text-anchor="middle" fill="#57606a">WORK</text>
+      <rect x="292" y="126" width="124" height="86" rx="8" fill="#f3ece2" stroke="#e2d6c6"/>
+      <text class="num" x="354" y="168" text-anchor="middle" fill="#2a2118">50/50</text>
+      <text class="cap" x="354" y="188" text-anchor="middle" fill="#6e604f">SCHOOL &amp;</text>
+      <text class="cap" x="354" y="201" text-anchor="middle" fill="#6e604f">WORK</text>
     </g>
   </g>
 
   <!-- language proficiency -->
   <g>
     <g class="unit" style="animation-delay:0.45s">
-      <text class="lang" x="452" y="152" fill="#1f2328">Slovak</text>
-      <rect x="566" y="143" width="176" height="8" rx="4" fill="#e4e8ed"/>
-      <rect class="bar" style="animation-delay:0.60s" x="566" y="143" width="176" height="8" rx="4" fill="#1a7f37"/>
-      <text class="lvl" x="758" y="152" fill="#57606a">native</text>
+      <text class="lang" x="452" y="152" fill="#2a2118">Slovak</text>
+      <rect x="566" y="143" width="176" height="8" rx="4" fill="#ddd0bd"/>
+      <rect class="bar" style="animation-delay:0.60s" x="566" y="143" width="176" height="8" rx="4" fill="#c2410c"/>
+      <text class="lvl" x="758" y="152" fill="#6e604f">native</text>
     </g>
     <g class="unit" style="animation-delay:0.55s">
-      <text class="lang" x="452" y="180" fill="#1f2328">English</text>
-      <rect x="566" y="171" width="176" height="8" rx="4" fill="#e4e8ed"/>
-      <rect class="bar" style="animation-delay:0.70s" x="566" y="171" width="137" height="8" rx="4" fill="#1a7f37"/>
-      <text class="lvl" x="758" y="180" fill="#57606a">C1</text>
+      <text class="lang" x="452" y="180" fill="#2a2118">English</text>
+      <rect x="566" y="171" width="176" height="8" rx="4" fill="#ddd0bd"/>
+      <rect class="bar" style="animation-delay:0.70s" x="566" y="171" width="137" height="8" rx="4" fill="#c2410c"/>
+      <text class="lvl" x="758" y="180" fill="#6e604f">C1</text>
     </g>
     <g class="unit" style="animation-delay:0.65s">
-      <text class="lang" x="452" y="208" fill="#1f2328">Japanese</text>
-      <rect x="566" y="199" width="176" height="8" rx="4" fill="#e4e8ed"/>
-      <rect class="bar" style="animation-delay:0.80s" x="566" y="199" width="35" height="8" rx="4" fill="#1a7f37"/>
-      <text class="lvl" x="758" y="208" fill="#57606a">N5</text>
+      <text class="lang" x="452" y="208" fill="#2a2118">Japanese</text>
+      <rect x="566" y="199" width="176" height="8" rx="4" fill="#ddd0bd"/>
+      <rect class="bar" style="animation-delay:0.80s" x="566" y="199" width="35" height="8" rx="4" fill="#c2410c"/>
+      <text class="lvl" x="758" y="208" fill="#6e604f">N5</text>
     </g>
     <g class="unit" style="animation-delay:0.75s">
-      <text class="lang" x="452" y="236" fill="#1f2328">German</text>
-      <rect x="566" y="227" width="176" height="8" rx="4" fill="#e4e8ed"/>
-      <rect class="bar" style="animation-delay:0.90s" x="566" y="227" width="26" height="8" rx="4" fill="#1a7f37"/>
-      <text class="lvl" x="758" y="236" fill="#57606a">A1</text>
+      <text class="lang" x="452" y="236" fill="#2a2118">German</text>
+      <rect x="566" y="227" width="176" height="8" rx="4" fill="#ddd0bd"/>
+      <rect class="bar" style="animation-delay:0.90s" x="566" y="227" width="26" height="8" rx="4" fill="#c2410c"/>
+      <text class="lvl" x="758" y="236" fill="#6e604f">A1</text>
     </g>
   </g>
 </svg>

@@ -46,14 +46,15 @@ CYCLE_START = 2.2         # let the fetch finish drawing before anything moves
 SCAN_START = 2.4
 
 # ---------------------------------------------------------------- palettes ---
+# Shiori's palette: src/ui/base.css in Matejejko/shiori
 DARK = dict(
-    surface="#161b22", chrome="#0d1117", border="#30363d", rule="#484f58",
-    text="#e6edf3", muted="#8b949e", accent="#3fb950", blue="#58a6ff",
-    swatches=["#484f58", "#ff7b72", "#3fb950", "#d29922",
-              "#58a6ff", "#bc8cff", "#39c5cf", "#e6edf3"],
+    surface="#22201d", chrome="#171614", border="#37332e", rule="#77706a",
+    text="#ece8e1", muted="#a39d93", accent="#f97316", path="#fb923c",
+    swatches=["#37332e", "#77706a", "#a39d93", "#ece8e1",
+              "#3a2a1d", "#c2410c", "#f97316", "#fb923c"],
     # tone ramp for the portrait, darkest cell first
-    ink=[(0x17, 0x3d, 0x24), (0x23, 0x86, 0x36), (0x3f, 0xb9, 0x50),
-         (0x6d, 0xdc, 0x7c), (0xd2, 0xfa, 0xd8)],
+    ink=[(0x3a, 0x2a, 0x1d), (0xc2, 0x41, 0x0c), (0xf9, 0x73, 0x16),
+         (0xfb, 0x92, 0x3c), (0xf6, 0xe3, 0xd4)],
 )
 
 # ------------------------------------------------------------------ fetch ----
@@ -344,7 +345,7 @@ def typed(text, x, y, theme, start=0.50, step=0.06):
         '<tspan fill="%s"> </tspan><tspan fill="%s" font-weight="700">~</tspan>'
         '<tspan fill="%s"> $ </tspan><tspan fill="%s">%s</tspan>'
         '<tspan class="cursor-cmd" fill="%s">█</tspan></text>'
-        % (x, y, theme["accent"], theme["muted"], theme["blue"], theme["muted"],
+        % (x, y, theme["accent"], theme["muted"], theme["path"], theme["muted"],
            theme["text"], chars, theme["text"]), end
     )
 
@@ -438,7 +439,7 @@ def build(grid, theme):
   </g>
 
   <!-- fresh prompt -->
-  <text class="row fade" x="28" y="542" xml:space="preserve" style="animation-delay:3.1s"><tspan fill="{t['accent']}" font-weight="700">matej@cachyos</tspan><tspan fill="{t['muted']}"> </tspan><tspan fill="{t['blue']}" font-weight="700">~</tspan><tspan fill="{t['muted']}"> $ </tspan><tspan class="cursor" fill="{t['text']}">█</tspan></text>
+  <text class="row fade" x="28" y="542" xml:space="preserve" style="animation-delay:3.1s"><tspan fill="{t['accent']}" font-weight="700">matej@cachyos</tspan><tspan fill="{t['muted']}"> </tspan><tspan fill="{t['path']}" font-weight="700">~</tspan><tspan fill="{t['muted']}"> $ </tspan><tspan class="cursor" fill="{t['text']}">█</tspan></text>
 </svg>
 '''
 

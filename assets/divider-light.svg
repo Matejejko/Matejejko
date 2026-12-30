@@ -28,17 +28,17 @@
 
   <defs>
     <linearGradient id="gl" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#1a7f37" stop-opacity="0"/>
-      <stop offset="1" stop-color="#1a7f37" stop-opacity="0.7"/>
+      <stop offset="0" stop-color="#c2410c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#c2410c" stop-opacity="0.7"/>
     </linearGradient>
     <linearGradient id="gr" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#1a7f37" stop-opacity="0.7"/>
-      <stop offset="1" stop-color="#1a7f37" stop-opacity="0"/>
+      <stop offset="0" stop-color="#c2410c" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#c2410c" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <rect class="l l-left"  x="130" y="27.25" width="274" height="1.5" fill="url(#gl)"/>
   <rect class="l l-right" x="436" y="27.25" width="274" height="1.5" fill="url(#gr)"/>
-  <circle class="pulse" cx="420" cy="28" r="7" fill="none" stroke="#1a7f37" stroke-width="1.5"/>
-  <circle class="dot" cx="420" cy="28" r="4" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+  <circle class="pulse" cx="420" cy="28" r="7" fill="none" stroke="#c2410c" stroke-width="1.5"/>
+  <circle class="dot" cx="420" cy="28" r="4" fill="#f6e3d4" stroke="#c2410c" stroke-width="1.5"/>
 </svg>

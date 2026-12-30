@@ -5,7 +5,7 @@
       font-size: 13px;
     }
   </style>
-  <rect x="1" y="1" width="838" height="34" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-  <text x="18" y="23" xml:space="preserve"><tspan fill="#1a7f37" font-weight="700">[main]</tspan><tspan fill="#57606a">  0:telekom  1:homelab  </tspan><tspan fill="#1a7f37" font-weight="700">2:portfolio*</tspan><tspan fill="#57606a">  3:japanese-</tspan></text>
-  <text x="822" y="23" text-anchor="end" xml:space="preserve" fill="#57606a">"matejejko" · Košice, SK</text>
+  <rect x="1" y="1" width="838" height="34" rx="8" fill="#fbf7f1" stroke="#e2d6c6"/>
+  <text x="18" y="23" xml:space="preserve"><tspan fill="#c2410c" font-weight="700">[main]</tspan><tspan fill="#6e604f">  0:telekom  1:homelab  </tspan><tspan fill="#c2410c" font-weight="700">2:portfolio*</tspan><tspan fill="#6e604f">  3:japanese-</tspan></text>
+  <text x="822" y="23" text-anchor="end" xml:space="preserve" fill="#6e604f">"matejejko" · Košice, SK</text>
 </svg>
